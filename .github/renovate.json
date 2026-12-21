@@ -9,6 +9,6 @@
       "matchDepTypes": ["optionalDependencies"],
       "addLabels": ["optional"]
     }
-  ]
+  ],
   "extends": ["config:recommended", ":dependencyDashboard"]
 }
